@@ -46,3 +46,7 @@ smartpark-web/
 ## Add Firebase Web App
 1. Firebase Console → Project Settings → Add App → Web
 2. Copy appId and add to js/firebase-config.js
+
+## Screenshots
+
+<img src="https://raw.githubusercontent.com/potendlamahesh/freelacer-/main/assets/images/smartpark-booking.jpg" width="260" alt="Booking screen">
